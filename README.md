@@ -33,6 +33,7 @@ If you want to contribute to this list, please make a PR
 
 | Name (site) | Github |
 |------------|------------|
+| [claw-army/claude-node](https://github.com/claw-army/claude-node) | <a href=https://github.com/claw-army/claude-node><img src="https://img.shields.io/github/stars/claw-army/claude-node?style=social" width=100/></a> |
 | [Kong](https://konghq.com/products/kong-ai-gateway) | <a href=https://github.com/Kong/kong><img src="https://img.shields.io/github/stars/Kong/kong?style=social" width=100/></a> |
 | [Litellm](https://docs.litellm.ai/docs/) | <a href=https://github.com/BerriAI/litellm><img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social" width=100/></a> |
 | [Portkey](https://portkey.ai/) | <a href=https://github.com/Portkey-AI/gateway><img src="https://img.shields.io/github/stars/Portkey-AI/gateway?style=social" width=100/></a> |
